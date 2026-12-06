@@ -33,10 +33,10 @@ DAYS = {
              "China samples an asteroid",
              "Tianwen-2 grabs samples from Kamo\u2019oalewa, the smallest body ever "
              "sampled; they return to Earth in 2027."),
-            ("HEALTH",
-             "$40-a-year HIV drug reaches Zambia",
-             "Generic lenacapavir, nearly 100% effective, arrives for some 190,000 "
-             "people at about $40 per person a year."),
+            ("FORT HOOD",
+             "U.S. military executes Fort Hood gunman",
+             "Nidal Hasan dies by firing squad \u2014 the U.S. military\u2019s "
+             "first execution in 65 years."),
             ("USA",
              "U.S. jobs: 6,000 lost, rate 4.0%",
              "Payrolls flat in November as retirements and the immigration crackdown "
@@ -54,21 +54,21 @@ DAYS = {
              "A truck fire in an expressway tunnel kills 26 people; the driver is "
              "arrested."),
         ],
-        "also": ("Blast at Russia\u2019s Sarov nuclear centre kills 5  \u2022  "
-                 "Gambia votes in its marble-ballot election  \u2022  "
-                 "Mike Waltz named White House press secretary"),
+        "also": ("U.S. F-16 down near Hormuz, pilot safe  \u2022  "
+                 "Yoon\u2019s sentence cut to 23 years  \u2022  "
+                 "AI hack claims hit U.S. agencies"),
     },
     "2026-12-06": {
         "date_line": "SUNDAY, 6 DECEMBER 2026",
         "stories": [
             ("GAZA",
              "Israel says Hamas military chief killed",
-             "Israeli forces say they killed Hamas\u2019s military-wing leader in an "
-             "overnight raid in Gaza."),
-            ("USA",
-             "U.S. military executes Fort Hood gunman",
-             "Nidal Hasan dies by firing squad \u2014 the first U.S. military "
-             "execution since 1961."),
+             "An Israeli airstrike kills Hamas military chief Nafiz Subaih in "
+             "Gaza City."),
+            ("LONDON",
+             "Spy chief: the world\u2019s wars are merging",
+             "The MI6 head warns conflicts involving Russia, Iran and others are "
+             "entangling \u2014 and getting harder to end."),
             ("PAKISTAN",
              "Eight hostages killed at mine siege",
              "The attack on the Reko Diq mine ends with eight hostages and all "
@@ -82,12 +82,12 @@ DAYS = {
              "The Senate\u2019s top Democrat will not seek re-election, ending a "
              "near-50-year run in Congress."),
             ("GAMBIA",
-             "Election count narrows to 4 points",
-             "President Barrow leads challenger Darboe 39% to 35% with most votes "
-             "counted; no winner yet."),
+             "Barrow wins third term in Gambia",
+             "President Barrow beats Darboe 39% to 35% as the count ends, "
+             "winning a third term."),
         ],
-        "also": ("Russian strikes kill 12 in Ukraine  \u2022  "
-                 "Gaia maps 2 billion stars  \u2022  "
+        "also": ("Ecuador floods kill 1 as El Ni\u00f1o strengthens  \u2022  "
+                 "Sweden names Busch foreign minister  \u2022  "
                  "Australia\u2019s under-16 social-media ban hits 1.5M accounts"),
     },
 }
@@ -168,13 +168,8 @@ def build(day, out_path):
     af = font(SANS_BOLD, 20)
     draw.text((MARGIN, 892), "ALSO TODAY", font=af, fill=RED)
     bf = font(SANS, 19)
-    for line in wrap(draw, data["also"], bf, W - 2 * MARGIN):
-        draw.text((MARGIN, 922), line, font=bf, fill=INK)
-        break  # one line by design; strip text is short
-    # second line of the strip if it wrapped
-    lines = wrap(draw, data["also"], bf, W - 2 * MARGIN)
-    if len(lines) > 1:
-        draw.text((MARGIN, 948), lines[1], font=bf, fill=INK)
+    for n, line in enumerate(wrap(draw, data["also"], bf, W - 2 * MARGIN)):
+        draw.text((MARGIN, 922 + n * 26), line, font=bf, fill=INK)
 
     # Footer
     ff = font(SANS, 15)

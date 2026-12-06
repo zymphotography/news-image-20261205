@@ -56,6 +56,7 @@ def main():
     if problems:
         for problem in problems:
             print(f"main.py: {problem}", file=sys.stderr)
+        raise SystemExit(1)
     else:
         print(f"main.py: wrote {dst} ({size} bytes, {dims[0]}x{dims[1]})")
 

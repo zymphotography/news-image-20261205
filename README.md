@@ -9,14 +9,15 @@ the make.fun bounty
 A newspaper-style front page, 1024×1024:
 
 1. **China samples an asteroid** — Tianwen-2 grabs samples from Kamo'oalewa.
-2. **$40-a-year HIV drug reaches Zambia** — generic lenacapavir arrives.
+2. **U.S. military executes Fort Hood gunman** — Nidal Hasan dies by firing
+   squad, the first U.S. military execution in 65 years.
 3. **U.S. jobs: 6,000 lost, rate 4.0%** — payrolls flat in November.
 4. **Nvidia misses SEC filing deadline** — cites "material weaknesses".
 5. **Gunmen storm Reko Diq mine** — five killed in Pakistan, hostages held.
 6. **Tunnel fire kills 26 in Fujian** — a truck fire in an expressway tunnel.
 
-Plus an "Also today" strip: blast at Russia's Sarov nuclear centre, Gambia's
-marble-ballot election, Mike Waltz named White House press secretary.
+Plus an "Also today" strip: U.S. F-16 down near Hormuz, Yoon's sentence cut
+to 23 years, AI hack claims hit U.S. agencies.
 
 Headlines were compiled from the day's world reporting (BBC, Reuters, The New
 York Times, Al Jazeera).
